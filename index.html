@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dinamo Bike | Taller y venta de bicicletas en Bahía Blanca</title>
 <meta name="description" content="Taller de bicicletas y venta en Bahía Blanca. Service, reparaciones, puesta a punto, bicis urbanas, de montaña y ruta. Zelarrayán 631.">
-<link rel="icon" href="logo.jpg">
+<link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -46,8 +46,8 @@ nav a:hover{color:var(--naranja)}
 
 /* Portada */
 .portada{min-height:100svh;display:flex;align-items:flex-end;padding:7rem 0 4rem;
-  background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.9)),url("local.jpg") center/cover,linear-gradient(135deg,var(--grafito),var(--negro))}
-.portada h1{font-size:clamp(2.5rem,8vw,5.2rem);letter-spacing:.005em;max-width:16ch;text-transform:uppercase}
+  background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.9)),url("images/fachada.jpg") center/cover,linear-gradient(135deg,var(--grafito),var(--negro))}
+.portada h1{font-size:clamp(3.4rem,13vw,8rem);letter-spacing:-.01em;max-width:11ch}
 .portada h1 em{font-style:normal;color:var(--naranja)}
 .portada p{font-size:1.25rem;color:var(--claro);margin:1.2rem 0 1.8rem}
 .btn{display:inline-block;background:var(--naranja);color:var(--negro);font-weight:600;text-decoration:none;padding:.85rem 1.6rem;border-radius:3px;border:2px solid var(--naranja);transition:background .2s,color .2s}
@@ -61,7 +61,7 @@ section{padding:5rem 0}
 .intro{color:var(--gris);margin-bottom:2.5rem}
 
 /* Servicios */
-.servicios{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1px;background:var(--grafito);border:1px solid var(--grafito)}
+.servicios{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;background:var(--grafito);border:1px solid var(--grafito)}
 .servicio{background:var(--negro);padding:1.6rem;border-left:4px solid var(--naranja)}
 .servicio p{color:var(--gris);margin:.5rem 0 0;font-size:1rem}
 
@@ -71,9 +71,9 @@ section{padding:5rem 0}
 .bici::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.88))}
 .bici div{position:relative}
 .bici p{margin:.4rem 0 0;color:var(--claro);font-size:1rem}
-.u{background-image:url("bici-urbana.jpg"),linear-gradient(160deg,#3a3a3a,#111)}
-.m{background-image:url("bici-montana.jpg"),linear-gradient(160deg,#4a2a14,#111)}
-.r{background-image:url("bici-ruta.jpg"),linear-gradient(160deg,#333,#000)}
+.u{background-image:url("images/bici-urbana.jpg"),linear-gradient(160deg,#3a3a3a,#111)}
+.m{background-image:url("images/bici-montana.jpg"),linear-gradient(160deg,#4a2a14,#111)}
+.r{background-image:url("images/bici-ruta.jpg"),linear-gradient(160deg,#333,#000)}
 .nota{margin-top:1.5rem;color:var(--gris);font-size:.95rem}
 
 /* Promociones */
@@ -105,7 +105,7 @@ footer{padding:2rem 0;border-top:1px solid var(--grafito);color:var(--gris);font
 
 <header>
   <a class="marca" href="#inicio">
-    <img src="logo.jpg" alt="" onerror="this.style.display='none'">
+    <img src="images/logo.png" alt="" onerror="this.style.display='none'">
     Dinamo <span>Bike</span>
   </a>
   <button id="abrir" aria-controls="menu" aria-expanded="false">Menú</button>
@@ -124,8 +124,8 @@ footer{padding:2rem 0;border-top:1px solid var(--grafito);color:var(--gris);font
 
   <div class="portada">
     <div class="wrap">
-      <h1><em>Ventas y taller</em> de bicicletas en el centro de Bahía Blanca</h1>
-      <p>Service, reparaciones y venta de bicis urbanas, de montaña y ruta. Traé tu bici sin turno previo, en nuestro horario de atención.</p>
+      <h1>Tu bici, <em>a punto</em></h1>
+      <p>Taller y venta de bicicletas en el centro de Bahía Blanca.</p>
       <a class="btn" href="https://wa.me/5492915385618?text=Hola%20Dinamo%20Bike%2C%20quer%C3%ADa%20hacer%20una%20consulta" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
       <a class="btn sec" href="#servicios">Ver servicios</a>
     </div>
@@ -135,22 +135,17 @@ footer{padding:2rem 0;border-top:1px solid var(--grafito);color:var(--gris);font
   <section id="servicios">
     <div class="wrap">
       <h2>Servicios del taller</h2>
-      <p class="intro">Trabajamos con bicis urbanas, de montaña y de ruta. No hace falta sacar turno: traé tu bici en horario de atención y te decimos qué necesita antes de empezar.</p>
+      <p class="intro">Trabajamos con bicis urbanas, de montaña y de ruta. Traela y te decimos qué necesita antes de empezar.</p>
       <div class="servicios">
-        <div class="servicio"><h3>Service y reparaciones</h3><p>Trabajamos con bicicletas urbanas, de montaña y de ruta. Te asesoramos en el taller y te decimos qué necesita tu bici.</p></div>
-        <div class="servicio"><h3>Armado y desarmado de bicicletas</h3><p>Armado profesional de bicicletas nuevas o en caja, desarme integral para mantenimiento o traslado y puesta a punto general de todos los componentes antes de rodar.</p></div>
-        <div class="servicio"><h3>Ajuste de cambios</h3><p>Regulación precisa de descarrilador, pata de cambio, tensión de cables y alineación de puntera para lograr pases limpios, silenciosos y sin saltos bajo carga. Ideal para uso urbano, ruta o MTB en Bahía Blanca.</p></div>
-        <div class="servicio"><h3>Ajuste de dirección</h3><p>Revisión, limpieza, engrase y ajuste de juego de dirección o caja de dirección para eliminar ruidos, holguras o trabas al girar el manubrio. Mayor control y seguridad en cada salida.</p></div>
-        <div class="servicio"><h3>Ajuste de frenos</h3><p>Calibración, centrado de calipers, regulación de tiro y revisión de pastillas o patines en frenos a disco o V-brake para garantizar frenadas firmes, progresivas y sin roces molestos.</p></div>
-        <div class="servicio"><h3>Ajuste del desviador de cambios</h3><p>Calibración de topes superior e inferior, altura y ángulo del desviador delantero para evitar roces con la cadena y asegurar subidas y bajadas de plato rápidas y confiables.</p></div>
-        <div class="servicio"><h3>Alineación de la rueda</h3><p>Centrado lateral y radial de ruedas en banco, verificación de tensión de rayos y corrección de alabeos para mejorar la rodadura, evitar golpes en frenos y prolongar la vida útil del aro.</p></div>
-        <div class="servicio"><h3>Inspección de seguridad</h3><p>Control integral de frenos, torque de tornillería, estado de cubiertas, transmisión y juego en ruedas y dirección. Ideal antes de salir a entrenar, viajar o volver a rodar tras mucho tiempo.</p></div>
-        <div class="servicio"><h3>Reparación de ruedas y tubos</h3><p>Emparchado y reemplazo de cámaras, cambio de cubiertas, revisión de fondo de llanta, sellado tubeless y reparación de pinchaduras con presión óptima para ciudad, ruta o MTB en Bahía Blanca.</p></div>
-        <div class="servicio"><h3>Revisión</h3><p>Diagnóstico general del estado mecánico de la bicicleta en taller para detectar desgastes en cadena, piñón, frenos o rodamientos y presupuestar el service adecuado según tu uso.</p></div>
-        <div class="servicio"><h3>Service full completo de bicicletas</h3><p>Desarme, limpieza profunda, desengrase y lubricación de transmisión, mazas, dirección y caja pedalera, más centrado de ruedas y ajuste integral de frenos y cambios. Tu bici queda como nueva.</p></div>
-        <div class="servicio"><h3>Purgado de frenos hidráulicos</h3><p>Vaciado completo y reemplazo de líquido mineral o DOT (Shimano, SRAM, Tektro y más), eliminación de aire en el circuito y limpieza de calipers para recuperar tacto firme y potencia de frenado.</p></div>
+        <div class="servicio"><h3>Revisión general</h3><p>Control completo de frenos, cambios, ruedas, dirección y transmisión. Ideal para saber cómo está tu bici.</p></div>
+        <div class="servicio"><h3>Puesta a punto</h3><p>Ajuste y lubricación de todo el conjunto para que ruede como nueva.</p></div>
+        <div class="servicio"><h3>Cambios</h3><p>Regulación y reparación de desviadores y cambios traseros, cables y fundas.</p></div>
+        <div class="servicio"><h3>Frenos hidráulicos y a disco</h3><p>Purga, cambio de pastillas, ajuste y reparación de frenos hidráulicos.</p></div>
+        <div class="servicio"><h3>Alineación de ruedas</h3><p>Centrado de llantas, ajuste de rayos y reparación de ruedas torcidas.</p></div>
+        <div class="servicio"><h3>Pinchaduras</h3><p>Reparación y cambio de cámaras y cubiertas, para salir rápido del apuro.</p></div>
+        <div class="servicio"><h3>Repuestos y accesorios</h3><p>Cámaras, cubiertas, cadenas, luces, cascos, candados y más.</p></div>
       </div>
-      <p class="nota">Para pasarte un presupuesto necesitamos ver la bici, así que podés acercarte directamente, sin turno previo. Si tenés dudas, escribinos por WhatsApp.</p>
+      <p class="nota">Para pasarte un presupuesto necesitamos ver la bici. Consultanos por WhatsApp y coordinamos.</p>
     </div>
   </section>
 
@@ -201,7 +196,7 @@ footer{padding:2rem 0;border-top:1px solid var(--grafito);color:var(--gris);font
   <section id="contacto" class="gris">
     <div class="wrap contacto">
       <h2>Hablemos</h2>
-      <p>Escribinos para consultar por una bici o pedir un repuesto. Para el taller no hace falta turno: venís cuando quieras en horario de atención. Te respondemos en el horario de atención.</p>
+      <p>Escribinos para pedir turno, consultar una bici o pedir un repuesto. Te respondemos en el horario de atención.</p>
       <a class="btn" href="https://wa.me/5492915385618" target="_blank" rel="noopener">WhatsApp 291 538-5618</a>
     </div>
   </section>
