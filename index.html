@@ -4,207 +4,221 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dinamo Bike | Taller y venta de bicicletas en Bahía Blanca</title>
-<meta name="description" content="Service técnico, reparación y puesta a punto de bicicletas en Bahía Blanca. Venta de bicis, repuestos y accesorios. Zelarrayán 631, a pocas cuadras de Plaza Rivadavia.">
-<meta property="og:title" content="Dinamo Bike | Taller y venta de bicicletas en Bahía Blanca">
-<meta property="og:description" content="Service, reparaciones y puesta a punto. Repuestos y accesorios. Zelarrayán 631, Bahía Blanca.">
-<meta property="og:image" content="logo.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🚲%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BicycleStore",
-  "name": "Dinamo Bike",
-  "image": "local.jpg",
-  "telephone": "+5492915385618",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Zelarrayán 631",
-    "addressLocality": "Bahía Blanca",
-    "addressRegion": "Buenos Aires",
-    "addressCountry": "AR"
-  },
-  "openingHoursSpecification": [
-    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "20:00"},
-    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "13:00"},
-    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "16:00", "closes": "20:00"}
-  ]
-}
-</script>
+<meta name="description" content="Taller de bicicletas y venta en Bahía Blanca. Service, reparaciones, puesta a punto, bicis urbanas, de montaña y ruta. Zelarrayán 631.">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --negro:#0e0e0e;
-  --grafito:#1c1c1c;
-  --linea:#333;
-  --hueso:#f2efe9;
-  --gris:#b5b1a9;
-  --rojo:#e03a2f;
-  --verde:#25d366;
+  --negro:#000;
+  --carbon:#1a1a1a;
+  --grafito:#2b2b2b;
+  --gris:#9a9a9a;
+  --claro:#ededed;
+  --naranja:#ff6a13;
+  --titulo:'Barlow Condensed','Arial Narrow',Arial,sans-serif;
+  --texto:'Barlow',Arial,Helvetica,sans-serif;
 }
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{
-  background:var(--negro);color:var(--hueso);
-  font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
-  line-height:1.55;font-size:17px;
-}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--negro);color:var(--claro);font-family:var(--texto);font-size:1.05rem;line-height:1.6}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-section{padding:56px 0;border-top:1px solid var(--linea)}
-h1,h2,h3{font-family:Impact,"Arial Narrow Bold","Arial Black",sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05}
-h2{font-size:clamp(30px,5vw,44px);margin-bottom:20px}
-h3{font-size:22px;margin-bottom:6px}
-p{max-width:62ch;color:var(--gris)}
+:focus-visible{outline:3px solid var(--naranja);outline-offset:3px}
+h1,h2,h3{font-family:var(--titulo);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:.6rem}
+h3{font-size:1.6rem;font-weight:700}
+p{margin:0 0 1rem;max-width:62ch}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.5rem}
+
+/* Encabezado */
+header{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 1.25rem;background:rgba(0,0,0,.92);border-bottom:1px solid var(--grafito)}
+.marca{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-family:var(--titulo);font-size:1.5rem;font-weight:800}
+.marca img{height:38px;width:auto;display:block}
+.marca span{color:var(--naranja)}
+#abrir{background:none;border:2px solid var(--gris);color:var(--claro);font:600 1rem var(--texto);padding:.35rem .9rem;border-radius:3px;cursor:pointer}
+#abrir:hover{border-color:var(--naranja);color:var(--naranja)}
+nav{position:fixed;top:0;right:0;bottom:0;width:min(320px,85vw);background:var(--carbon);z-index:30;padding:5rem 2rem 2rem;transform:translateX(100%);transition:transform .3s;border-left:3px solid var(--naranja)}
+nav.abierto{transform:none}
+nav a{display:block;font-family:var(--titulo);font-size:1.8rem;font-weight:700;text-decoration:none;padding:.5rem 0}
+nav a:hover{color:var(--naranja)}
+#cerrar{position:absolute;top:.9rem;right:1rem;background:none;border:0;color:var(--claro);font-size:2rem;cursor:pointer}
 
 /* Portada */
-.hero{padding:28px 0 56px;border-top:0}
-.marca{display:flex;align-items:center;gap:12px;margin-bottom:36px}
-.marca img{width:56px;height:56px;border-radius:8px;object-fit:cover}
-.marca span{font-family:Impact,"Arial Black",sans-serif;font-size:22px;letter-spacing:.04em}
-.hero-grid{display:grid;gap:32px;align-items:center}
-@media(min-width:820px){.hero-grid{grid-template-columns:1.1fr .9fr}}
-h1{font-size:clamp(42px,9vw,84px);text-transform:uppercase}
-h1 em{font-style:normal;color:var(--rojo)}
-.hero p{font-size:19px;margin:18px 0 26px;color:var(--hueso)}
-.hero img.fachada{width:100%;height:auto;border-radius:10px;display:block;border:1px solid var(--linea)}
-.botones{display:flex;flex-wrap:wrap;gap:12px}
-.btn{
-  display:inline-block;padding:15px 24px;border-radius:8px;font-weight:700;text-decoration:none;
-  font-size:17px;border:2px solid transparent;text-align:center;
-}
-.btn-wa{background:var(--verde);color:#06240f}
-.btn-wa:hover{filter:brightness(1.08)}
-.btn-sec{border-color:var(--hueso)}
-.btn-sec:hover{background:var(--hueso);color:var(--negro)}
+.portada{min-height:100svh;display:flex;align-items:flex-end;padding:7rem 0 4rem;
+  background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.9)),url("local.jpg") center/cover,linear-gradient(135deg,var(--grafito),var(--negro))}
+.portada h1{font-size:clamp(2.5rem,8vw,5.2rem);letter-spacing:.005em;max-width:16ch;text-transform:uppercase}
+.portada h1 em{font-style:normal;color:var(--naranja)}
+.portada p{font-size:1.25rem;color:var(--claro);margin:1.2rem 0 1.8rem}
+.btn{display:inline-block;background:var(--naranja);color:var(--negro);font-weight:600;text-decoration:none;padding:.85rem 1.6rem;border-radius:3px;border:2px solid var(--naranja);transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:var(--naranja)}
+.btn.sec{background:transparent;color:var(--claro);border-color:var(--gris);margin-left:.6rem}
+.btn.sec:hover{border-color:var(--naranja);color:var(--naranja)}
+
+/* Secciones */
+section{padding:5rem 0}
+.gris{background:var(--carbon)}
+.intro{color:var(--gris);margin-bottom:2.5rem}
 
 /* Servicios */
-.lista{display:grid;gap:0;margin-top:8px}
-@media(min-width:720px){.lista{grid-template-columns:1fr 1fr;column-gap:48px}}
-.item{padding:18px 0;border-bottom:1px solid var(--linea)}
-.item p{font-size:16px}
+.servicios{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1px;background:var(--grafito);border:1px solid var(--grafito)}
+.servicio{background:var(--negro);padding:1.6rem;border-left:4px solid var(--naranja)}
+.servicio p{color:var(--gris);margin:.5rem 0 0;font-size:1rem}
 
-/* Venta */
-.venta{background:var(--grafito)}
-.venta .wrap{display:grid;gap:12px}
+/* Bicicletas */
+.bicis{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.bici{position:relative;min-height:320px;display:flex;align-items:flex-end;padding:1.5rem;border:1px solid var(--grafito);background-size:cover;background-position:center;background-color:var(--grafito)}
+.bici::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.88))}
+.bici div{position:relative}
+.bici p{margin:.4rem 0 0;color:var(--claro);font-size:1rem}
+.u{background-image:url("bici-urbana.jpg"),linear-gradient(160deg,#3a3a3a,#111)}
+.m{background-image:url("bici-montana.jpg"),linear-gradient(160deg,#4a2a14,#111)}
+.r{background-image:url("bici-ruta.jpg"),linear-gradient(160deg,#333,#000)}
+.nota{margin-top:1.5rem;color:var(--gris);font-size:.95rem}
 
-/* Visita */
-.visita-grid{display:grid;gap:32px}
-@media(min-width:820px){.visita-grid{grid-template-columns:1fr 1.1fr}}
-dl{display:grid;gap:18px}
-dt{font-weight:700;color:var(--hueso);margin-bottom:2px}
-dd{color:var(--gris)}
-dd strong{color:var(--hueso);font-weight:600}
-.horarios{width:100%;border-collapse:collapse}
-.horarios td{padding:4px 0;color:var(--gris);vertical-align:top}
-.horarios td:last-child{text-align:right;color:var(--hueso)}
-iframe{width:100%;height:340px;border:0;border-radius:10px;filter:grayscale(.3)}
+/* Promociones */
+.promos{background:var(--naranja);color:var(--negro)}
+.promos .intro{color:#2b1200}
+.formas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:1rem}
+.forma{background:var(--negro);color:var(--claro);padding:1.4rem;border-radius:3px}
+.forma h3{color:var(--naranja);margin-bottom:.4rem}
+.forma p{margin:0;font-size:1rem}
+.promos .nota{color:#2b1200}
 
-footer{padding:28px 0 96px;border-top:1px solid var(--linea);color:var(--gris);font-size:14px}
+/* Ubicación */
+.ubicacion{display:grid;gap:2rem;grid-template-columns:1fr}
+@media(min-width:850px){.ubicacion{grid-template-columns:1fr 1.3fr}}
+.horarios{list-style:none;margin:1rem 0 0;padding:0}
+.horarios li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--grafito);padding:.6rem 0}
+.horarios span:last-child{color:var(--gris);text-align:right}
+iframe{width:100%;height:100%;min-height:340px;border:0;filter:grayscale(1) contrast(1.1)}
 
-/* Botón fijo en celular */
-.flotante{
-  position:fixed;left:12px;right:12px;bottom:12px;z-index:10;
-  display:flex;gap:10px;
-}
-.flotante .btn{flex:1;padding:14px 10px;box-shadow:0 4px 16px rgba(0,0,0,.5)}
-.flotante .btn-llamar{background:var(--hueso);color:var(--negro)}
-@media(min-width:820px){.flotante{display:none}footer{padding-bottom:28px}}
+/* Contacto */
+.contacto{text-align:left}
+footer{padding:2rem 0;border-top:1px solid var(--grafito);color:var(--gris);font-size:.95rem}
+
+@media(max-width:520px){.btn.sec{margin:.6rem 0 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}nav{transition:none}.btn{transition:none}}
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <div class="wrap">
-    <div class="marca">
-      <img src="logo.jpg" alt="Logo de Dinamo Bike">
-      <span>DINAMO BIKE</span>
-    </div>
-    <div class="hero-grid">
-      <div>
-        <h1>VENTAS Y TALLER DE BICICLETAS EN EL CENTRO DE <em>BAHIA BLANCA</em></h1>
-        <p>Taller técnico y venta de bicicletas, repuestos y accesorios en pleno centro, a pocas cuadras de Plaza Rivadavia.</p>
-        <div class="botones">
-          <a class="btn btn-wa" href="https://wa.me/5492915385618?text=Hola%20Dinamo%20Bike%2C%20quiero%20consultar%20por%20un%20service" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
-          <a class="btn btn-sec" href="#visita">Cómo llegar</a>
-        </div>
-      </div>
-      <img class="fachada" src="local.jpg" width="633" height="477" alt="Frente del local Dinamo Shop &amp; Service en Zelarrayán 631">
-    </div>
-  </div>
+<header>
+  <a class="marca" href="#inicio">
+    <img src="logo.jpg" alt="" onerror="this.style.display='none'">
+    Dinamo <span>Bike</span>
+  </a>
+  <button id="abrir" aria-controls="menu" aria-expanded="false">Menú</button>
 </header>
 
-<main>
-  <section id="service">
+<nav id="menu" aria-label="Principal">
+  <button id="cerrar" aria-label="Cerrar menú">&times;</button>
+  <a href="#servicios">Servicios</a>
+  <a href="#bicicletas">Bicicletas</a>
+  <a href="#promociones">Promociones</a>
+  <a href="#ubicacion">Dónde estamos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<main id="inicio">
+
+  <div class="portada">
     <div class="wrap">
-      <h2>Service y reparaciones</h2>
-      <p>Trabajamos con bicicletas urbanas, de montaña y de ruta. Te asesoramos en el taller y te decimos qué necesita tu bici.</p>
-      <div class="lista">
-        <div class="item"><h3>Ajuste de cambios</h3><p>Regulación precisa de descarrilador, pata de cambio, tensión de cables y alineación de puntera para lograr pases limpios, silenciosos y sin saltos bajo carga. Ideal para uso urbano, ruta o MTB en Bahía Blanca.</p></div>
-        <div class="item"><h3>Ajuste de dirección</h3><p>Revisión, limpieza, engrase y ajuste de juego de dirección o caja de dirección para eliminar ruidos, holguras o trabas al girar el manubrio. Mayor control y seguridad en cada salida.</p></div>
-        <div class="item"><h3>Ajuste de frenos</h3><p>Calibración, centrado de calipers, regulación de tiro y revisión de pastillas o patines en frenos a disco o V-brake para garantizar frenadas firmes, progresivas y sin roces molestos.</p></div>
-        <div class="item"><h3>Ajuste del desviador de cambios</h3><p>Calibración de topes superior e inferior, altura y ángulo del desviador delantero para evitar roces con la cadena y asegurar subidas y bajadas de plato rápidas y confiables.</p></div>
-        <div class="item"><h3>Alineación de la rueda</h3><p>Centrado lateral y radial de ruedas en banco, verificación de tensión de rayos y corrección de alabeos para mejorar la rodadura, evitar golpes en frenos y prolongar la vida útil del aro.</p></div>
-        <div class="item"><h3>Armado y desarmado de bicicletas</h3><p>Armado profesional de bicicletas nuevas o en caja, desarme integral para mantenimiento o traslado y puesta a punto general de todos los componentes antes de rodar.</p></div>
-        <div class="item"><h3>Inspección de seguridad</h3><p>Control integral de frenos, torque de tornillería, estado de cubiertas, transmisión y juego en ruedas y dirección. Ideal antes de salir a entrenar, viajar o volver a rodar tras mucho tiempo.</p></div>
-        <div class="item"><h3>Reparación de ruedas y tubos</h3><p>Emparchado y reemplazo de cámaras, cambio de cubiertas, revisión de fondo de llanta, sellado tubeless y reparación de pinchaduras con presión óptima para ciudad, ruta o MTB en Bahía Blanca.</p></div>
-        <div class="item"><h3>Revisión</h3><p>Diagnóstico general del estado mecánico de la bicicleta en taller para detectar desgastes en cadena, piñón, frenos o rodamientos y presupuestar el service adecuado según tu uso.</p></div>
-        <div class="item"><h3>Service full completo de Bicicletas</h3><p>Desarme, limpieza profunda, desengrase y lubricación de transmisión, mazas, dirección y caja pedalera, más centrado de ruedas y ajuste integral de frenos y cambios. Tu bici queda como nueva.</p></div>
-        <div class="item"><h3>Purgado de frenos hidráulicos</h3><p>Vaciado completo y reemplazo de líquido mineral o DOT (Shimano, SRAM, Tektro y más), eliminación de aire en el circuito y limpieza de calipers para recuperar tacto firme y potencia de frenado.</p></div>
+      <h1><em>Ventas y taller</em> de bicicletas en el centro de Bahía Blanca</h1>
+      <p>Service, reparaciones y venta de bicis urbanas, de montaña y ruta. Traé tu bici sin turno previo, en nuestro horario de atención.</p>
+      <a class="btn" href="https://wa.me/5492915385618?text=Hola%20Dinamo%20Bike%2C%20quer%C3%ADa%20hacer%20una%20consulta" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+      <a class="btn sec" href="#servicios">Ver servicios</a>
+    </div>
+  </div>
+
+  <!-- SERVICIOS: editá, agregá o quitá tarjetas -->
+  <section id="servicios">
+    <div class="wrap">
+      <h2>Servicios del taller</h2>
+      <p class="intro">Trabajamos con bicis urbanas, de montaña y de ruta. No hace falta sacar turno: traé tu bici en horario de atención y te decimos qué necesita antes de empezar.</p>
+      <div class="servicios">
+        <div class="servicio"><h3>Service y reparaciones</h3><p>Trabajamos con bicicletas urbanas, de montaña y de ruta. Te asesoramos en el taller y te decimos qué necesita tu bici.</p></div>
+        <div class="servicio"><h3>Armado y desarmado de bicicletas</h3><p>Armado profesional de bicicletas nuevas o en caja, desarme integral para mantenimiento o traslado y puesta a punto general de todos los componentes antes de rodar.</p></div>
+        <div class="servicio"><h3>Ajuste de cambios</h3><p>Regulación precisa de descarrilador, pata de cambio, tensión de cables y alineación de puntera para lograr pases limpios, silenciosos y sin saltos bajo carga. Ideal para uso urbano, ruta o MTB en Bahía Blanca.</p></div>
+        <div class="servicio"><h3>Ajuste de dirección</h3><p>Revisión, limpieza, engrase y ajuste de juego de dirección o caja de dirección para eliminar ruidos, holguras o trabas al girar el manubrio. Mayor control y seguridad en cada salida.</p></div>
+        <div class="servicio"><h3>Ajuste de frenos</h3><p>Calibración, centrado de calipers, regulación de tiro y revisión de pastillas o patines en frenos a disco o V-brake para garantizar frenadas firmes, progresivas y sin roces molestos.</p></div>
+        <div class="servicio"><h3>Ajuste del desviador de cambios</h3><p>Calibración de topes superior e inferior, altura y ángulo del desviador delantero para evitar roces con la cadena y asegurar subidas y bajadas de plato rápidas y confiables.</p></div>
+        <div class="servicio"><h3>Alineación de la rueda</h3><p>Centrado lateral y radial de ruedas en banco, verificación de tensión de rayos y corrección de alabeos para mejorar la rodadura, evitar golpes en frenos y prolongar la vida útil del aro.</p></div>
+        <div class="servicio"><h3>Inspección de seguridad</h3><p>Control integral de frenos, torque de tornillería, estado de cubiertas, transmisión y juego en ruedas y dirección. Ideal antes de salir a entrenar, viajar o volver a rodar tras mucho tiempo.</p></div>
+        <div class="servicio"><h3>Reparación de ruedas y tubos</h3><p>Emparchado y reemplazo de cámaras, cambio de cubiertas, revisión de fondo de llanta, sellado tubeless y reparación de pinchaduras con presión óptima para ciudad, ruta o MTB en Bahía Blanca.</p></div>
+        <div class="servicio"><h3>Revisión</h3><p>Diagnóstico general del estado mecánico de la bicicleta en taller para detectar desgastes en cadena, piñón, frenos o rodamientos y presupuestar el service adecuado según tu uso.</p></div>
+        <div class="servicio"><h3>Service full completo de bicicletas</h3><p>Desarme, limpieza profunda, desengrase y lubricación de transmisión, mazas, dirección y caja pedalera, más centrado de ruedas y ajuste integral de frenos y cambios. Tu bici queda como nueva.</p></div>
+        <div class="servicio"><h3>Purgado de frenos hidráulicos</h3><p>Vaciado completo y reemplazo de líquido mineral o DOT (Shimano, SRAM, Tektro y más), eliminación de aire en el circuito y limpieza de calipers para recuperar tacto firme y potencia de frenado.</p></div>
       </div>
+      <p class="nota">Para pasarte un presupuesto necesitamos ver la bici, así que podés acercarte directamente, sin turno previo. Si tenés dudas, escribinos por WhatsApp.</p>
     </div>
   </section>
 
-  <section class="venta">
+  <!-- BICICLETAS: reemplazá las fotos en la carpeta images/ -->
+  <section id="bicicletas" class="gris">
     <div class="wrap">
-      <h2>Bicicletas, repuestos y accesorios</h2>
-      <p>Vendemos bicicletas y una selección de repuestos y accesorios para el uso diario o el entrenamiento. Si buscás una pieza puntual, consultanos por WhatsApp.</p>
-      <div class="botones" style="margin-top:12px">
-        <a class="btn btn-wa" href="https://wa.me/5492915385618?text=Hola%20Dinamo%20Bike%2C%20quiero%20consultar%20por%20un%20repuesto" target="_blank" rel="noopener">Consultar un repuesto</a>
+      <h2>Venta de bicicletas</h2>
+      <p class="intro">Tenemos bicis para moverte por la ciudad, salir al cerro o sumar kilómetros en ruta. El stock cambia, por eso te conviene consultar.</p>
+      <div class="bicis">
+        <article class="bici u"><div><h3>Urbanas</h3><p>Cómodas y resistentes para el día a día.</p></div></article>
+        <article class="bici m"><div><h3>Montaña</h3><p>Mountain bikes para senderos y caminos de tierra.</p></div></article>
+        <article class="bici r"><div><h3>Ruta</h3><p>Livianas y rápidas para rodar largo.</p></div></article>
       </div>
+      <p class="nota">Consultá modelos, talles y disponibilidad. <a href="https://wa.me/5492915385618?text=Hola%2C%20quer%C3%ADa%20consultar%20por%20bicicletas%20disponibles" target="_blank" rel="noopener">Preguntanos por WhatsApp</a>.</p>
     </div>
   </section>
 
-  <section id="visita">
+  <!-- PROMOCIONES: textos de ejemplo, reemplazalos por los reales -->
+  <section id="promociones" class="promos">
     <div class="wrap">
-      <h2>Visitanos</h2>
-      <div class="visita-grid">
-        <dl>
-          <div>
-            <dt>Dirección</dt>
-            <dd><strong>Zelarrayán 631</strong>, Bahía Blanca, Buenos Aires<br>Centro, a unas cuadras de Plaza Rivadavia</dd>
-          </div>
-          <div>
-            <dt>Horarios</dt>
-            <dd>
-              <table class="horarios">
-                <tr><td>Lunes a viernes</td><td>9:00 a 20:00</td></tr>
-                <tr><td>Sábados</td><td>10:00 a 13:00 y 16:00 a 20:00</td></tr>
-              </table>
-            </dd>
-          </div>
-          <div>
-            <dt>WhatsApp y teléfono</dt>
-            <dd><a href="https://wa.me/5492915385618" target="_blank" rel="noopener"><strong>291 538-5618</strong></a></dd>
-          </div>
-          <div class="botones">
-            <a class="btn btn-sec" href="https://share.google/Pth59uD95yYkNq8Ch" target="_blank" rel="noopener">Abrir en Google Maps</a>
-          </div>
-        </dl>
-        <iframe title="Mapa de Dinamo Bike en Zelarrayán 631, Bahía Blanca" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=Zelarray%C3%A1n+631,+Bah%C3%ADa+Blanca,+Buenos+Aires,+Argentina&amp;output=embed"></iframe>
+      <h2>Formas de pago y promociones</h2>
+      <p class="intro">Elegí cómo pagar. Consultá las opciones vigentes para cada producto.</p>
+      <div class="formas">
+        <div class="forma"><h3>Cuotas</h3><p>Cuotas con tarjetas de crédito seleccionadas.</p></div>
+        <div class="forma"><h3>Efectivo o transferencia</h3><p>Descuento pagando al contado.</p></div>
+        <div class="forma"><h3>Service + bici</h3><p>Beneficios especiales en servicios para quienes compran su bici con nosotros.</p></div>
       </div>
+      <p class="nota">Promociones sujetas a cambios y a disponibilidad. Consultá condiciones y vigencia.</p>
+    </div>
+  </section>
+
+  <section id="ubicacion">
+    <div class="wrap ubicacion">
+      <div>
+        <h2>Dónde estamos</h2>
+        <p>Zelarrayán 631, Bahía Blanca. En el centro, a pocas cuadras de Plaza Rivadavia.</p>
+        <ul class="horarios">
+          <li><span>Lunes a viernes</span><span>9:00 a 20:00</span></li>
+          <li><span>Sábados</span><span>10:00 a 13:00 y 16:00 a 20:00</span></li>
+          <li><span>Domingos</span><span>Cerrado</span></li>
+        </ul>
+      </div>
+      <iframe title="Mapa de Dinamo Bike" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Zelarray%C3%A1n+631,+Bah%C3%ADa+Blanca,+Buenos+Aires&amp;output=embed"></iframe>
+    </div>
+  </section>
+
+  <section id="contacto" class="gris">
+    <div class="wrap contacto">
+      <h2>Hablemos</h2>
+      <p>Escribinos para consultar por una bici o pedir un repuesto. Para el taller no hace falta turno: venís cuando quieras en horario de atención. Te respondemos en el horario de atención.</p>
+      <a class="btn" href="https://wa.me/5492915385618" target="_blank" rel="noopener">WhatsApp 291 538-5618</a>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">Dinamo Bike · Zelarrayán 631, Bahía Blanca</div>
+  <div class="wrap">Dinamo Bike (Dinamo Shop &amp; Service) &ndash; Zelarrayán 631, Bahía Blanca &ndash; <span id="anio"></span></div>
 </footer>
 
-<div class="flotante">
-  <a class="btn btn-wa" href="https://wa.me/5492915385618" target="_blank" rel="noopener">WhatsApp</a>
-  <a class="btn btn-llamar" href="tel:+5492915385618">Llamar</a>
-</div>
-
+<script>
+  var menu=document.getElementById('menu'),abrir=document.getElementById('abrir');
+  function alternar(v){menu.classList.toggle('abierto',v);abrir.setAttribute('aria-expanded',v)}
+  abrir.onclick=function(){alternar(true)};
+  document.getElementById('cerrar').onclick=function(){alternar(false)};
+  menu.querySelectorAll('a').forEach(function(a){a.onclick=function(){alternar(false)}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')alternar(false)});
+  document.getElementById('anio').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
