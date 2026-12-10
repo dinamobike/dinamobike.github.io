@@ -43,6 +43,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KH48W8HRCD"></script>
+<script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','G-KH48W8HRCD');
+</script>
 <style>
 :root{
   --negro:#000;
@@ -290,6 +298,12 @@ footer{padding:2rem 0;border-top:1px solid var(--grafito);color:var(--gris);font
   menu.querySelectorAll('a').forEach(function(a){a.onclick=function(){alternar(false)}});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')alternar(false)});
   document.getElementById('anio').textContent=new Date().getFullYear();
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href]');
+    if(!a||typeof gtag!=='function')return;
+    if(a.href.indexOf('wa.me')>-1)gtag('event','click_whatsapp',{ubicacion:a.classList.contains('wapp')?'boton_flotante':'enlace'});
+    else if(a.href.indexOf('instagram.com')>-1)gtag('event','click_instagram');
+  });
 </script>
 </body>
 </html>
