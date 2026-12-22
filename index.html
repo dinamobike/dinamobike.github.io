@@ -180,9 +180,60 @@ footer{padding:2rem 0;border-top:1px solid var(--grafito);color:var(--gris);font
 .oferta .btn{text-align:center;margin-top:auto}
 @media(max-width:520px){.btn.sec{margin:.6rem 0 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}nav{transition:none}.btn{transition:none}}
+
+/* Renovación visual Dinamo Bike */
+::selection{background:var(--naranja);color:var(--negro)}
+header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(0,0,0,.78);transition:background .3s,box-shadow .3s,border-color .3s}
+header.scrolled{background:rgba(0,0,0,.96);box-shadow:0 8px 30px rgba(0,0,0,.35);border-color:rgba(255,106,19,.35)}
+.portada{position:relative;isolation:isolate;overflow:hidden}
+.portada::before{content:"";position:absolute;z-index:0;inset:-3%;background:url("local.png") center 55%/cover no-repeat;opacity:.22;filter:saturate(1.2);animation:heroDrift 26s ease-in-out infinite alternate;pointer-events:none}
+.portada::after{content:"";position:absolute;z-index:0;inset:0;background:linear-gradient(110deg,rgba(0,0,0,.38),transparent 58%),linear-gradient(0deg,rgba(0,0,0,.35),transparent 55%);pointer-events:none}
+.portada .wrap{position:relative;z-index:1}
+.portada h1{animation:heroRise .9s both}
+.portada h1 em{ text-shadow:0 0 28px rgba(255,106,19,.2)}
+.portada p{animation:heroRise .9s .12s both}
+.portada .btn{animation:heroRise .9s .22s both}
+.portada .btn.sec{animation-delay:.32s}
+.btn{position:relative;overflow:hidden;box-shadow:0 7px 20px rgba(255,106,19,.12);transition:transform .25s,background .25s,color .25s,border-color .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(255,106,19,.22)}
+.btn:active{transform:translateY(-1px)}
+.servicio,.oferta,.bici,.forma,.logo-marca{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.servicio:hover{transform:translateY(-5px);border-left-color:#fff;box-shadow:0 14px 30px rgba(0,0,0,.28)}
+.oferta{overflow:hidden;border-radius:5px}
+.oferta:hover{transform:translateY(-7px);border-color:var(--naranja);box-shadow:0 18px 42px rgba(0,0,0,.42)}
+.oferta-foto img{transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s}
+.oferta:hover .oferta-foto img{transform:scale(1.055);filter:saturate(1.12)}
+.bici{overflow:hidden;border-radius:4px}
+.bici::before{transition:opacity .4s,transform .7s}
+.bici:hover{transform:translateY(-6px);border-color:var(--naranja);box-shadow:0 18px 38px rgba(0,0,0,.35)}
+.bici:hover::before{transform:scale(1.06);opacity:.92}
+.forma:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(0,0,0,.2)}
+.logo-marca{filter:grayscale(.2);transition:transform .3s,filter .3s,box-shadow .3s}
+.logo-marca:hover{transform:translateY(-5px) scale(1.025);filter:grayscale(0);box-shadow:0 12px 26px rgba(0,0,0,.25)}
+.wapp{animation:wappPulse 3.2s ease-in-out infinite;transition:transform .25s,box-shadow .25s}
+.wapp:hover{transform:scale(1.12);box-shadow:0 0 0 9px rgba(255,106,19,.13),0 8px 25px rgba(0,0,0,.5)}
+#progreso{position:fixed;z-index:40;top:0;left:0;width:0;height:3px;background:linear-gradient(90deg,var(--naranja-osc),#ffb16e);box-shadow:0 0 12px rgba(255,106,19,.55);pointer-events:none}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:none}
+.reveal-delay-1{transition-delay:.08s}.reveal-delay-2{transition-delay:.16s}.reveal-delay-3{transition-delay:.24s}
+section h2{position:relative}
+section h2::after{content:"";display:block;width:54px;height:4px;background:var(--naranja);margin-top:.65rem;transition:width .4s}
+section h2:hover::after{width:100px}
+nav{box-shadow:-18px 0 45px rgba(0,0,0,.35)}
+nav a{transition:color .2s,transform .2s}
+nav a:hover{transform:translateX(5px)}
+iframe{transition:filter .4s}
+iframe:hover{filter:grayscale(.25) contrast(1.05)}
+@keyframes heroRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes heroDrift{from{transform:scale(1.02) translate3d(-.4%,0,0)}to{transform:scale(1.09) translate3d(.4%,-.5%,0)}}
+@keyframes wappPulse{0%,78%,100%{box-shadow:0 4px 14px rgba(0,0,0,.6)}88%{box-shadow:0 0 0 10px rgba(255,106,19,0),0 4px 14px rgba(0,0,0,.6)}84%{box-shadow:0 0 0 0 rgba(255,106,19,.22),0 4px 14px rgba(0,0,0,.6)}}
+@media(max-width:700px){.portada::before{opacity:.13;background-position:center center}.portada::after{background:linear-gradient(0deg,rgba(0,0,0,.45),rgba(0,0,0,.08))}.servicios{grid-template-columns:1fr}.ofertas{grid-template-columns:1fr}.oferta{max-width:520px;width:100%}.portada .btn{margin-bottom:.25rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
 </style>
 </head>
 <body>
+<div id="progreso" aria-hidden="true"></div>
 
 <header>
   <a class="marca" href="#inicio">
@@ -447,7 +498,37 @@ footer{padding:2rem 0;border-top:1px solid var(--grafito);color:var(--gris);font
   document.getElementById('cerrar').onclick=function(){alternar(false)};
   menu.querySelectorAll('a').forEach(function(a){a.onclick=function(){alternar(false)}});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')alternar(false)});
+
   document.getElementById('anio').textContent=new Date().getFullYear();
+
+  // Progreso de lectura y encabezado dinámico
+  var barra=document.getElementById('progreso'),cabecera=document.querySelector('header');
+  function actualizarScroll(){
+    var recorrido=document.documentElement.scrollHeight-window.innerHeight;
+    var avance=recorrido>0?(window.scrollY/recorrido)*100:0;
+    barra.style.width=avance+'%';
+    cabecera.classList.toggle('scrolled',window.scrollY>24);
+  }
+  actualizarScroll();
+  window.addEventListener('scroll',actualizarScroll,{passive:true});
+
+  // Aparición progresiva de contenidos al entrar en pantalla
+  var reducirMovimiento=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reducirMovimiento && 'IntersectionObserver' in window){
+    var observador=new IntersectionObserver(function(registros,obs){
+      registros.forEach(function(registro){
+        if(registro.isIntersecting){registro.target.classList.add('visible');obs.unobserve(registro.target)}
+      });
+    },{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+    document.querySelectorAll('main section .wrap > h2, main section .wrap > .intro, .servicio, .oferta, .bici, .forma, .logo-marca, .ubicacion > div, .ubicacion iframe, .contacto > *').forEach(function(el,i){
+      el.classList.add('reveal');
+      if(i%4===1)el.classList.add('reveal-delay-1');
+      if(i%4===2)el.classList.add('reveal-delay-2');
+      if(i%4===3)el.classList.add('reveal-delay-3');
+      observador.observe(el);
+    });
+  }
+
   document.addEventListener('click',function(e){
     var a=e.target.closest('a[href]');
     if(!a||typeof gtag!=='function')return;
