@@ -146,6 +146,16 @@ section{padding:5rem 0}
 .forma{background:var(--negro);color:var(--claro);padding:1.4rem;border-radius:3px}
 .forma h3{color:var(--naranja);margin-bottom:.4rem}
 .forma p{margin:0;font-size:1rem}
+.medios-pago{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1.4rem;margin:1.5rem auto .5rem;padding:1rem;background:#fff;border-radius:4px}
+.medios-pago img{display:block;max-width:130px;max-height:42px;width:auto;height:auto;object-fit:contain}
+.medios-pago .marca-pago{font-weight:900;font-size:1.25rem;letter-spacing:-.04em;white-space:nowrap}
+.medios-pago .visa{color:#1a1f71;font-style:italic}
+.medios-pago .mastercard{color:#222}
+.medios-pago .mercadopago{color:#009ee3}
+.medios-pago .gocuotas{color:#512da8}
+.medios-pago .mc-icon{display:inline-flex;align-items:center;margin-right:.25rem}
+.medios-pago .mc-icon i{display:block;width:21px;height:21px;border-radius:50%;background:#eb001b}
+.medios-pago .mc-icon i+i{margin-left:-8px;background:#f79e1b;mix-blend-mode:multiply}
 .promos .nota{color:#2b1200}
 
 /* Ubicación */
@@ -386,11 +396,17 @@ footer{padding:2rem 0;border-top:1px solid var(--grafito);color:var(--gris);font
       <p class="destacado">Tenemos el mejor precio directo de fábrica en todas nuestras bicicletas, consultanos!</p>
       <p class="intro">Elegí cómo pagar. Consultá las opciones vigentes para cada producto.</p>
       <div class="formas">
-        <div class="forma"><h3>Cuotas</h3><p>3 CUOTAS SIN INTERÉS!<br>Financiación en hasta 12 Cuotas.</p></div>
-        <div class="forma"><h3>Efectivo o Transferencia</h3><p>Descuento pagando al contado.</p></div>
+        <div class="forma"><h3>EFECTIVO / TRANSFERENCIA</h3><p>Grandes descuentos pagando con cualquiera de estos medios.</p></div>
+        <div class="forma"><h3>CUOTAS</h3><p>3 cuotas sin interés con todas las tarjetas bancarias (física o QR).<br><br>3 cuotas sin interés con tu tarjeta de crédito de Mercado Pago (física o QR).<br><br>4 cuotas con GO CUOTAS.</p></div>
         <div class="forma"><h3>Garantía</h3><p>Todas nuestras bicicletas incluyen un Services sin Cargo a los 30 días y cuentan con Garantía Oficial.</p></div>
       </div>
-      <p class="nota">Promociones sujetas a cambios y a disponibilidad. Consultá condiciones y vigencia.</p>
+      <p class="nota">(*) Aplica sobre precios de lista - Consultanos.</p>
+      <div class="medios-pago" aria-label="Medios de pago">
+        <span class="marca-pago visa">VISA</span>
+        <span class="marca-pago mastercard"><span class="mc-icon" aria-hidden="true"><i></i><i></i></span>mastercard</span>
+        <span class="marca-pago mercadopago">mercado pago</span>
+        <span class="marca-pago gocuotas">GO CUOTAS</span>
+      </div>
     </div>
   </section>
 
