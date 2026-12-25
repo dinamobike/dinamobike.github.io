@@ -113,8 +113,8 @@ nav a:hover{color:var(--naranja)}
 .portada .btn-social{display:flex;width:fit-content;max-width:100%;margin:.5rem 0;align-items:center;justify-content:center;background:var(--naranja);border:2px solid var(--naranja);color:var(--negro)}
 .portada .btn-social:hover{background:var(--naranja);border-color:var(--naranja);color:var(--negro)}
 @media(max-width:520px){
-  .portada .btn-social{display:flex;width:100%;max-width:100%;margin:.55rem 0;text-align:center}
-  .portada .btn-social svg{flex:0 0 1.25rem}
+  .portada .btn-social{display:flex;box-sizing:border-box;width:100%;max-width:100%;margin:.55rem 0;padding:.75rem .65rem;gap:.45rem;font-size:clamp(.78rem,3.5vw,.9rem);white-space:nowrap;text-align:center}
+  .portada .btn-social svg{width:1.15rem;height:1.15rem;flex:0 0 1.15rem}
 }
 .btn:active{transform:scale(.97)}
 .btn.sec{background:linear-gradient(var(--naranja),var(--naranja)) left center/0 100% no-repeat,transparent;color:var(--claro);border-color:var(--gris);margin-left:.6rem}
