@@ -110,8 +110,13 @@ nav a:hover{color:var(--naranja)}
 .btn:hover{background-size:100% 100%;color:var(--naranja)}
 .btn-social{display:flex;width:max-content;max-width:100%;align-items:center;justify-content:center;gap:.6rem;margin:.45rem 0}
 .btn-social svg{width:1.25rem;height:1.25rem;flex:0 0 auto;fill:currentColor}
-.btn-instagram{background-color:#d62976;border-color:#d62976;color:#fff}
-.btn-instagram:hover{border-color:#d62976;color:#d62976}
+.btn-instagram{background:linear-gradient(var(--negro),var(--negro)) left center/0 100% no-repeat,var(--naranja);border-color:var(--naranja);color:var(--negro)}
+.btn-instagram:hover{background-size:100% 100%;border-color:var(--naranja);color:var(--naranja)}
+.portada .btn-social{display:flex;width:fit-content;max-width:100%;margin:.5rem 0;align-items:center;justify-content:center}
+@media(max-width:520px){
+  .portada .btn-social{display:flex;width:100%;max-width:100%;margin:.55rem 0;text-align:center}
+  .portada .btn-social svg{flex:0 0 1.25rem}
+}
 .btn:active{transform:scale(.97)}
 .btn.sec{background:linear-gradient(var(--naranja),var(--naranja)) left center/0 100% no-repeat,transparent;color:var(--claro);border-color:var(--gris);margin-left:.6rem}
 .btn.sec:hover{background-size:100% 100%;border-color:var(--naranja);color:var(--negro)}
